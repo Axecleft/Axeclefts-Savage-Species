@@ -1,0 +1,13 @@
+2026/12/13-12:59:01.112 2b24 Recovering log #30
+2026/12/13-12:59:01.352 2b24 Delete type=0 #30
+2026/12/13-12:59:01.352 2b24 Delete type=3 #29
+2026/12/13-17:10:32.137 6a4 Level-0 table #34: started
+2026/12/13-17:10:32.137 6a4 Level-0 table #34: 0 bytes OK
+2026/12/13-17:10:32.230 6a4 Delete type=0 #32
+2026/12/13-17:10:32.231 6a4 Manual compaction at level-0 from '!items!02HrCCXQtAey5IkE' @ 72057594037927935 : 1 .. '!items!yj0wmMWeFOCLjTKC' @ 0 : 0; will stop at '!items!yj0wmMWeFOCLjTKC' @ 56 : 1
+2026/12/13-17:10:32.231 6a4 Compacting 1@0 + 0@1 files
+2026/12/13-17:10:32.286 6a4 Generated table #35@0: 56 keys, 73507 bytes
+2026/12/13-17:10:32.286 6a4 Compacted 1@0 + 0@1 files => 73507 bytes
+2026/12/13-17:10:32.341 6a4 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/13-17:10:32.343 6a4 Delete type=2 #15
+2026/12/13-17:10:32.343 6a4 Manual compaction at level-0 from '!items!yj0wmMWeFOCLjTKC' @ 56 : 1 .. '!items!yj0wmMWeFOCLjTKC' @ 0 : 0; will stop at (end)
